@@ -1,4 +1,4 @@
-1. Create a CSV file containing metadata records for all the items that you want to add to [knolwedge.uchicago.edu](https://knowledge.uchicago.edu/)
+1. Create a CSV file containing metadata records for all the items that you want to add to [knowledge.uchicago.edu](https://knowledge.uchicago.edu/)
 1. Create a [SimpleArchiveFormat directory tree](https://wiki.duraspace.org/display/DSDOC6x/Importing+and+Exporting+Items+via+Simple+Archive+Format)
 1. Login to knowledge.uchicago.edu and upload the zip file
 1. Get the DOIs for the new records in knowledge.uchicago.edu
