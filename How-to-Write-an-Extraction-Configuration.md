@@ -10,7 +10,7 @@ There are three categories of extraction configuration instructions
 
 A particular extraction instruction might look like
 
-```application/json
+```json
 {
     "singles": {
         "title": {"base": "DISS_description/DISS_title"}
