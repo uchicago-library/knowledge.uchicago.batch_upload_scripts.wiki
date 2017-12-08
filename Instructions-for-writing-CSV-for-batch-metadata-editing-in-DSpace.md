@@ -1,0 +1,1 @@
+See DSpace documentation for [batch metadata editing](https://wiki.duraspace.org/display/DSDOC6x/Batch+Metadata+Editing)
