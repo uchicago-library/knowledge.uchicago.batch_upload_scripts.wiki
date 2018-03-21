@@ -1,3 +1,5 @@
+This workflow depends on the proquest export zip files in /projects/etd being in owncloud and indexed.
+
 1. Create a CSV file containing the following columns   
   - Graduation
   - Division
